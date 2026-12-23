@@ -1,0 +1,36 @@
+.flotantes {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.flotante {
+  position: absolute;
+  bottom: -40px;
+  color: var(--rojo);
+  opacity: 0;
+  animation: subir linear infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes subir {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(-8deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: var(--op);
+  }
+  50% {
+    transform: translate3d(var(--sway), -55vh, 0) rotate(8deg);
+  }
+  88% {
+    opacity: var(--op);
+  }
+  100% {
+    transform: translate3d(0, -112vh, 0) rotate(-6deg);
+    opacity: 0;
+  }
+}

@@ -1,0 +1,244 @@
+.pregunta {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+  overflow: hidden;
+  animation: pregunta-entra 1.3s var(--ease-suave) both;
+}
+
+.pregunta-brillo {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 140vmax;
+  height: 140vmax;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(closest-side, rgba(242, 199, 194, 0.55), rgba(249, 228, 223, 0.25) 45%, transparent 70%);
+  pointer-events: none;
+  animation: brillo 6s ease-in-out infinite;
+}
+
+.pregunta-tarjeta {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  padding: 40px 22px 30px;
+  text-align: center;
+  border-radius: 28px;
+  background:
+    radial-gradient(100% 60% at 50% 0%, rgba(255, 255, 255, 0.95), transparent 70%),
+    linear-gradient(180deg, #fffaf4, #fbeee6);
+  box-shadow:
+    0 0 0 1px rgba(201, 99, 109, 0.12),
+    0 30px 70px -30px rgba(169, 75, 86, 0.5),
+    0 10px 30px -18px rgba(91, 59, 55, 0.25);
+}
+
+.pregunta-tarjeta::before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border-radius: 20px;
+  border: 1px solid rgba(201, 99, 109, 0.14);
+  pointer-events: none;
+}
+
+.pregunta-corazones {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 8px;
+  color: var(--rojo);
+  margin-bottom: 8px;
+}
+.pregunta-corazones svg:nth-child(2) {
+  animation: latido 1.6s ease-in-out infinite;
+}
+.pregunta-corazones svg:nth-child(odd) {
+  opacity: 0.55;
+}
+
+.pregunta-texto {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+}
+
+.pregunta-nombre {
+  font-family: var(--script);
+  font-weight: 400;
+  font-size: clamp(3.4rem, 17vw, 4.4rem);
+  line-height: 1.05;
+  color: var(--rojo-medio);
+  animation: subir-suave 1.2s var(--ease-suave) 0.35s both;
+}
+
+.pregunta-linea {
+  font-style: italic;
+  font-size: clamp(1.75rem, 8vw, 2.3rem);
+  line-height: 1.2;
+  color: var(--texto);
+  animation: subir-suave 1.2s var(--ease-suave) 0.9s both;
+}
+
+.pregunta-botones {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 34px;
+  animation: subir-suave 1s var(--ease-suave) 1.6s both;
+}
+
+.slot {
+  display: flex;
+  align-items: flex-start;
+}
+.slot-si {
+  justify-content: flex-end;
+}
+.slot-no {
+  justify-content: flex-start;
+}
+
+/* Cuando el "No" desaparece, el "Sí" se acomoda en el centro */
+.si-centro {
+  display: inline-block;
+  transition: transform 0.9s var(--ease-suave) 0.35s;
+}
+.solo .si-centro {
+  transform: translateX(calc(50% + 7px));
+}
+
+.btn-si {
+  min-width: 118px;
+  font-size: 1.3rem;
+  transition:
+    transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 0.3s ease;
+  animation: pulso-si 2.4s ease-in-out 2.6s infinite;
+}
+
+.btn-no {
+  position: relative;
+  z-index: 5;
+  min-width: 96px;
+  will-change: transform;
+  transition:
+    transform 0.5s cubic-bezier(0.34, 1.45, 0.64, 1),
+    opacity 0.4s ease;
+}
+
+.btn-no.moviendo {
+  font-size: 1.05rem;
+}
+
+.btn-no .no-texto {
+  display: inline-block;
+  animation: no-texto 0.45s ease both;
+}
+
+.btn-no.se-fue {
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    transform 0.6s cubic-bezier(0.6, -0.4, 0.7, 0.4),
+    opacity 0.6s ease;
+}
+
+.pregunta-nota {
+  min-height: 1.6em;
+  margin-top: 22px;
+  font-style: italic;
+  font-size: 1.08rem;
+  color: var(--texto-suave);
+  opacity: 0;
+  transform: translateY(6px);
+  transition:
+    opacity 0.8s ease 0.3s,
+    transform 0.8s ease 0.3s;
+}
+.pregunta-nota.on {
+  opacity: 1;
+  transform: none;
+}
+
+.pregunta.aceptado /* Cuando el "No" desaparece, el "Sí" se acomoda en el centro */
+.si-centro {
+  display: inline-block;
+  transition: transform 0.9s var(--ease-suave) 0.35s;
+}
+.solo .si-centro {
+  transform: translateX(calc(50% + 7px));
+}
+
+.btn-si {
+  animation: none;
+  box-shadow:
+    0 0 0 8px rgba(217, 122, 130, 0.18),
+    0 14px 30px -10px rgba(169, 75, 86, 0.7);
+}
+
+@keyframes pregunta-entra {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes subir-suave {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes brillo {
+  0%,
+  100% {
+    opacity: 0.85;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.06);
+  }
+}
+
+@keyframes pulso-si {
+  0%,
+  100% {
+    box-shadow:
+      0 10px 24px -10px rgba(169, 75, 86, 0.65),
+      0 0 0 0 rgba(217, 122, 130, 0.45);
+  }
+  50% {
+    box-shadow:
+      0 10px 24px -10px rgba(169, 75, 86, 0.65),
+      0 0 0 12px rgba(217, 122, 130, 0);
+  }
+}
+
+@keyframes no-texto {
+  0% {
+    transform: rotate(-6deg) scale(0.9);
+    opacity: 0.3;
+  }
+  60% {
+    transform: rotate(4deg) scale(1.04);
+    opacity: 1;
+  }
+  100% {
+    transform: none;
+  }
+}
