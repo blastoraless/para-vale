@@ -84,7 +84,7 @@ export default function Transicion({ onContinuar }) {
             ) : (
               <>
                 <p className="resp-principal">Levantá la mirada… 👀</p>
-                <p className="resp-sub">(y por las dudas, también te lo dejo escrito)</p>
+                <p className="resp-sub">(Y por las dudas, también te lo dejo escrito)</p>
               </>
             )}
             <Corazon size={18} className="resp-corazon" />

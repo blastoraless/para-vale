@@ -33,7 +33,7 @@ export default function Sobre({ onAbierto }) {
     <section className={`portada fase-${fase}`}>
       <div className="portada-arriba">
         <p className="portada-eyebrow">
-          <Corazon size={11} /> para vos <Corazon size={11} />
+          <Corazon size={11} /> Para vos <Corazon size={11} />
         </p>
         <h1 className="portada-titulo">
           Una pequeña sorpresa
@@ -58,7 +58,7 @@ export default function Sobre({ onAbierto }) {
             <span className="papel-linea">
               <Corazon size={12} />
             </span>
-            <span className="papel-sub">con todo mi cariño</span>
+            <span className="papel-sub">Con todo mi cariño</span>
           </div>
           <div className="sobre-lado izq" />
           <div className="sobre-lado der" />
@@ -74,10 +74,10 @@ export default function Sobre({ onAbierto }) {
       <p className="portada-pista" aria-live="polite">
         {fase === "abierto" ? (
           <>
-            seguí bajando <span className="flecha">↓</span>
+            Seguí bajando <span className="flecha">↓</span>
           </>
         ) : (
-          "tocá el sobre para abrirlo"
+          "Tocá el sobre para abrirlo"
         )}
       </p>
     </section>

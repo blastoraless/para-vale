@@ -48,10 +48,10 @@ export default function Contador() {
 
   const p = partes(ahora - inicio.getTime());
   const celdas = [
-    { valor: String(p.dias), etiqueta: p.dias === 1 ? "día" : "días" },
-    { valor: dos(p.horas), etiqueta: "horas" },
-    { valor: dos(p.minutos), etiqueta: "minutos" },
-    { valor: dos(p.segundos), etiqueta: "segundos" },
+    { valor: String(p.dias), etiqueta: p.dias === 1 ? "Día" : "Días" },
+    { valor: dos(p.horas), etiqueta: "Horas" },
+    { valor: dos(p.minutos), etiqueta: "Minutos" },
+    { valor: dos(p.segundos), etiqueta: "Segundos" },
   ];
 
   return (

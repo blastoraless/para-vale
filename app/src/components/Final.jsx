@@ -39,7 +39,7 @@ export default function Final({ onReleer }) {
 
       <div className="final-foto aparece" style={{ "--d": "7400ms" }}>
         <Polaroid foto={FOTOS.final} giro={-2} />
-        <p className="final-pie">y esto recién empieza…</p>
+        <p className="final-pie">Y esto recién empieza…</p>
       </div>
 
       <button className="btn btn-suave final-releer aparece" style={{ "--d": "8200ms" }} onClick={onReleer}>
