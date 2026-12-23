@@ -191,7 +191,7 @@ const Pregunta = forwardRef(function Pregunta({ onSi }, refSeccion) {
         </div>
 
         <p className={`pregunta-nota ${noSeFue ? "on" : ""}`} aria-live="polite">
-          {noSeFue ? "El “No” se fue… creo que ya sabés la respuesta 😌" : "\u00a0"}
+          {noSeFue ? "El “No” se fue… creo que tenemos respuesta.. 😌" : "\u00a0"}
         </p>
       </div>
     </section>
