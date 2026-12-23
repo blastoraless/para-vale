@@ -23,7 +23,7 @@ export const BLOQUES = [
   {
     tipo: "p",
     texto:
-      "Me cuesta creer que te tengo en frente a una respuesta simple, para tenerte el resto de mi vida, porque te prometo vale.. te prometo que desde ese día, hasta hoy.. me tenes como un niño, con cada palabra, cada detalle, cada acción que haces me enamoro cada dia mas de vos, hasta de tus enojos.. te veo y cuando me retas, te quiero dar besitos jajaja..",
+      "Me cuesta creer que te tengo en frente a una respuesta simple, para tenerte el resto de mi vida, porque te prometo Vale.. te prometo que desde ese día, hasta hoy.. me tenes como un niño, con cada palabra, cada detalle, cada acción que haces me enamoro cada dia mas de vos, hasta de tus enojos.. te veo y cuando me retas, te quiero dar besitos jajaja..",
   },
   {
     tipo: "p",
