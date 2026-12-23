@@ -157,7 +157,7 @@ const Pregunta = forwardRef(function Pregunta({ onSi }, refSeccion) {
 
         <h2 className="pregunta-texto">
           <span className="pregunta-nombre">Vale,</span>
-          <span className="pregunta-linea">¿querés ser mi novia?</span>
+          <span className="pregunta-linea">¿Querés ser mi novia?</span>
         </h2>
 
         <div className={`pregunta-botones ${noSeFue ? "solo" : ""}`}>
