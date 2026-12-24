@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { FECHA_INICIO } from "../config.js";
 import "./Contador.css";
 
-export const CLAVE_SI = "vale-dijo-si";
+export const CLAVE_SI = "vale-dijo-si-v2"; // cambiar el nombre reinicia el contador guardado
 
 // Fecha de inicio: la configurada en config.js o, si está vacía,
 // el momento en que Vale tocó "Sí" (guardado en su celular).

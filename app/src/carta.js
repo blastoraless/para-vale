@@ -12,7 +12,7 @@ export const BLOQUES = [
   {
     tipo: "p",
     texto:
-      "Desde que apareciste en mi mundo, yo dije woow, que mujer mas perfecta y dije ella va a ser mi novia, a todos mis amigos le afirmaba \"ella va a ser mi novia\", y nadie me creía.. decían que jamás te ibas a fijar en mi.. si supieran la verdad 🤫..",
+      "Desde que apareciste en mi mundo, yo dije woow, que mujer mas perfecta y dije ella va a ser mi novia, a todos mis amigos le afirmaba \"Ella va a ser mi novia\", y nadie me creía.. decían que jamás te ibas a fijar en mi.. si supieran la verdad 🤫..",
   },
   {
     tipo: "p",
